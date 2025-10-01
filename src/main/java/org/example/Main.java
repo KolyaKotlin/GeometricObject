@@ -26,5 +26,18 @@ public class Main {
         System.out.println(" █▄ █ー ███▀▀▀▀▀▀▀╬");
         System.out.println("  ◥█████◤");
         System.out.println("  ══╩══╩══");
+        System.out.println(" ▬▬▬.◙.▬▬▬");
+        System.out.println("   ═▂▄▄▓▄▄▂");
+        System.out.println(" ◢◤ █▀▀████▄▄▄▄◢◤");
+        System.out.println(" █▄ █ー ███▀▀▀▀▀▀▀╬");
+        System.out.println("  ◥█████◤");
+        System.out.println("  ══╩══╩══");
+        System.out.println(" ▬▬▬.◙.▬▬▬");
+        System.out.println("   ═▂▄▄▓▄▄▂");
+        System.out.println(" ◢◤ █▀▀████▄▄▄▄◢◤");
+        System.out.println(" █▄ █ー ███▀▀▀▀▀▀▀╬");
+        System.out.println("  ◥█████◤");
+        System.out.println("  ══╩══╩══");
+
     }
 }
